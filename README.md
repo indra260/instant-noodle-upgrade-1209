@@ -9,16 +9,17 @@
 Entry for the make.fun bounty "One Instant Noodle Pack, One Genius
 Upgrade": one mouth-watering sentence naming the single best
 real-world upgrade that turns an instant noodle packet into a
-restaurant-grade bowl. Version 2 replaces the egg-yolk emulsion
-with a single ball of burrata torn open over the steaming bowl, so
-its creamy center floods the broth — one ingredient, no technique
-to get wrong, and a rich coating on every strand. The
-12-candidate duel behind the choice is in [DUEL.md](DUEL.md): the
-burrata line scored 24.0/25 against the incumbent's 19.5/25.
+restaurant-grade bowl. Version 3 drops the torn burrata ball --
+a pricey, perishable specialty item -- for a technique any home
+cook already owns: butter browned until nutty and amber, poured
+sizzling over the noodles so the toasted fat glistens on every
+strand. The twelve-candidate duel behind the choice is in
+[DUEL.md](DUEL.md): the brown-butter line scored 23.0/25 against
+the previous version's 19.5/25.
 
 ## The line
 
-> Tear open 1 cold burrata ball over the steaming noodles so its creamy center floods the broth and coats every strand in rich, milky ribbons.
+> Brown 1 tablespoon of butter for 2 minutes until it smells nutty and turns amber, then pour it sizzling over the noodles so every strand glistens with toasted richness.
 
 ## Run
 
