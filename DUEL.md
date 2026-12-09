@@ -1,44 +1,70 @@
-# Duel — One Instant Noodle Pack, One Genius Upgrade
+# Duel v2 — One Instant Noodle Pack, One Genius Upgrade
 
-Brief: ONE mouth-watering sentence, a single best real-world upgrade
-that turns an instant noodle packet into a restaurant-grade bowl.
-Specific technique/ingredient amounts, sensory, one upgrade only
-(not a list). Gate: 1–180 characters.
+Brief: ONE mouth-watering sentence, the single best real-world
+upgrade that turns an instant noodle packet into a restaurant-grade
+bowl. Gate: UTF-8 text of 1-180 characters. Judge weighs, in order:
+deliciousness, practicality, vivid detail, single-best focus.
 
-Thesis: the winning upgrade changes the broth's texture, not the
-toppings — texture is what separates a packet from a restaurant bowl.
+Incumbent (R1 #19/2,391, only 3 paid places): an egg-yolk and Kewpie
+mayo emulsion. Its fatal flaws: it is two ingredients, so it leaks
+points on single-best focus; tempering is the fiddliest move a home
+cook could be asked to do; and the yolk-mayo hack is the famous
+viral one, so the field is crowded with its cousins. A replacement
+must change mechanism, not wording.
 
-Rubric (each /10, total /50): Sensory (mouth-watering), Single
-(one upgrade only), Specific (amounts/technique), Transform
-(restaurant-grade leap), Clarity (one read, one sentence).
+Thesis: keep the incumbent's winning payoff — a rich coating on
+every strand — but get it from ONE ingredient with zero technique,
+so the sentence wins on focus and practicality at the same time.
 
-| # | Mechanism | Candidate | Sens | Sing | Spec | Tran | Clar | Total |
+Rubric (each /5, total /25): Single (one upgrade only), Concrete
+(amounts/technique measurable), Sensory (taste/texture/colour you
+can picture), Economy (no wasted words), Distinct (different from
+the crowded field).
+
+| # | Mechanism | Candidate | Sing | Conc | Sens | Econ | Dist | Total |
 |---|-----------|-----------|------|------|------|------|------|-------|
-| 1 | Emulsion | Whisk 1 egg yolk with 1 tablespoon Kewpie mayo in the bowl, temper with 1/2 cup hot noodle water, then add the noodles for a silky, golden broth that coats every strand. | 10 | 9 | 10 | 10 | 9 | 48 |
-| 2 | Bloom in fat | Bloom the seasoning packet in 2 tablespoons of foaming brown butter for 30 seconds, then toss in the drained noodles until every strand turns glossy and brick-red. | 9 | 10 | 9 | 8 | 9 | 45 |
-| 3 | Chili crisp | Stir 1 tablespoon of chili crisp into the hot broth so the oil blooms red and every slurp carries crunchy, garlicky heat. | 9 | 10 | 8 | 7 | 9 | 43 |
-| 4 | Nut butter body | Whisk 1 tablespoon of peanut butter into the hot broth until it turns creamy and nutty, clinging to the noodles like a satay sauce. | 8 | 10 | 8 | 8 | 8 | 42 |
-| 5 | Steam-melt cheese | Drape 1 slice of American cheese over the noodles, lid the bowl for 60 seconds, and let it melt into a glossy, creamy blanket. | 8 | 10 | 8 | 7 | 9 | 42 |
-| 6 | Aromatic oil pour | Fry 3 sliced garlic cloves in 2 tablespoons of oil until golden, then pour the sizzling oil over the bowl so it crackles on contact. | 9 | 9 | 9 | 7 | 8 | 42 |
-| 7 | Broth steep | Steep a dried shiitake in the cooking water for 10 minutes before adding the noodles, for a deep, earthy broth that tastes simmered all day. | 7 | 10 | 8 | 8 | 8 | 41 |
-| 8 | Acid + sesame | Finish with 1 teaspoon each of toasted sesame oil and black vinegar to wake the whole bowl up with nutty brightness. | 7 | 6 | 9 | 6 | 9 | 37 |
-| 9 | Jammy egg | Top the bowl with a 6-and-a-half-minute egg so the yolk spills gold into the broth and enriches every bite. | 8 | 10 | 8 | 6 | 9 | 41 |
-| 10 | Torch/broil finish | Zigzag Kewpie mayo over the drained noodles and broil 90 seconds until the ridges blister and caramelize. | 8 | 9 | 8 | 7 | 7 | 39 |
+| INC | Yolk-mayo emulsion | Whisk 1 egg yolk with 1 tablespoon Kewpie mayo in the bowl, temper with 1/2 cup hot noodle water, then add the noodles for a silky, golden broth that coats every strand. (169 ch) | 3.0 | 5.0 | 4.5 | 4.0 | 3.0 | 19.5 |
+| 1 | Crispy noodle cake | Fry the drained noodles in a hot skillet for 3 minutes until lacy and golden-crisp underneath, then set the cake in hot broth so the edges crackle while the center soaks. (170 ch) | 5.0 | 4.5 | 5.0 | 4.0 | 5.0 | 23.5 |
+| 2 | Burrata flood | Tear open 1 cold burrata ball over the steaming noodles so its creamy center floods the broth and coats every strand in rich, milky ribbons. (140 ch) | 5.0 | 4.5 | 5.0 | 5.0 | 4.5 | 24.0 |
+| 3 | Anchovy vanish | Melt 2 anchovy fillets into the hot broth until they vanish, leaving a deep, savory richness that makes the packet taste slow-simmered. (135 ch) | 5.0 | 4.5 | 4.0 | 5.0 | 4.0 | 22.5 |
+| 4 | Salted-yolk grate | Grate 1 salted egg yolk over the hot drained noodles so it melts into a golden, sandy coating with rich, savory depth in every bite. (132 ch) | 5.0 | 4.5 | 5.0 | 5.0 | 4.5 | 24.0 |
+| 5 | 'Nduja melt | Melt 1 tablespoon of 'nduja into the hot broth so its spicy pork fat turns the bowl brick-red, glossy, and fiery in every slurp. (128 ch) | 5.0 | 5.0 | 5.0 | 5.0 | 4.5 | 24.5 |
+| 6 | Bonito dance | Shower the steaming bowl with a handful of bonito flakes so they curl and dance on the heat, then melt into smoky umami. (120 ch) | 5.0 | 3.5 | 5.0 | 5.0 | 4.5 | 23.0 |
+| 7 | Kecap caramelize | Fry the drained noodles with 1 tablespoon of kecap manis for 2 minutes until dark, glossy, and caramelized at the edges like mie goreng. (136 ch) | 4.5 | 5.0 | 4.5 | 5.0 | 4.0 | 23.0 |
+| 8 | Doubanjiang red oil | Fry 1 tablespoon of doubanjiang in the pot for 30 seconds until the oil turns brick-red, then add water and noodles for a fiery, fermented depth. (145 ch) | 4.5 | 5.0 | 4.5 | 4.5 | 4.0 | 22.5 |
+| 9 | Parmesan-rind simmer | Simmer a Parmesan rind in the cooking water for 5 minutes so the broth gains a deep, cheesy savor no seasoning packet can fake. (127 ch) | 5.0 | 4.5 | 4.0 | 5.0 | 4.5 | 23.0 |
+| 10 | Alkaline spring | Add 1/4 teaspoon of baking soda to the cooking water so the noodles turn springy and ramen-shop chewy instead of soft and flabby. (129 ch) | 5.0 | 5.0 | 3.5 | 5.0 | 5.0 | 23.5 |
+| 11 | Blistered tomatoes | Blister a handful of cherry tomatoes in a hot pan for 3 minutes until jammy and bursting, then tip them and their sweet juices over the noodles. (144 ch) | 5.0 | 4.0 | 5.0 | 4.5 | 3.5 | 22.0 |
+| 12 | Squid-ink black | Stir 1 teaspoon of squid ink into the hot broth until the noodles turn glossy black and taste briny, rich, and unmistakably restaurant-grade. (141 ch) | 5.0 | 5.0 | 4.5 | 5.0 | 5.0 | 24.5 |
 
-## Head-to-head (top 3)
+## Head-to-head among the top, in the judge's own order
 
-- **1 vs 2:** Brown-butter blooming (2) is the purest single technique
-  and smells incredible, but it mostly intensifies the packet's own
-  seasoning. The emulsion (1) changes the broth's body into something
-  tonkotsu-like — a bigger restaurant-grade leap, and "coats every
-  strand" is the more mouth-watering final image. 1 wins.
-- **1 vs 3:** Chili crisp (3) is delicious but by now the default
-  suggestion everyone makes; it adds heat, not luxury. The emulsion is
-  the less obvious, more "genius" move and reads richer. 1 wins.
-- **2 vs 3:** 2 beats 3 on transformation (glossy, brick-red strands
-  vs. a spicier broth), so 2 is runner-up.
+The rubric above does not price sourcing, but the judge does:
+practicality is criterion 3, ahead of vivid detail. That demotes
+the two rubric leaders. 'Nduja (5) and squid ink (12) both need a
+specialty shop or a mail-order tube, and both tastes polarize —
+fiery pork fat and briny black broth thrill some eaters and repel
+others. Salted egg yolk (4) ties burrata on the rubric but needs
+an Asian grocer, and "drained noodles" quietly throws the broth
+away. The crispy cake (1) is the most practical of all — no
+shopping at all — but its payoff is texture only, and a judge can
+object that broth softens the crisp it just made.
 
-Fatal-flaw check on the winner: egg yolk + mayo could read as two
-ingredients, but they are one emulsion technique with one purpose, and
-the amounts make it immediately doable. No topping list, one sentence,
-sensory payoff last. Final line is candidate 1, unedited.
+Burrata (2) wins the judge's first criterion outright: a cold ball
+torn open over steaming noodles, its creamy center flooding the
+broth, is the most universally mouth-watering image in the set,
+and it keeps the incumbent's proven payoff (a rich coating on
+every strand) while fixing both fatal flaws — one ingredient
+instead of two, and no tempering, no technique, nothing to get
+wrong. It is a supermarket item, the cold-over-steaming contrast
+is vivid in one read, and at 140 characters it wastes no words.
+
+## Verdict
+
+REPLACE. Best candidate 24.0/25 vs incumbent 19.5/25, a margin of
++4.5, well past the +1.5 replacement threshold. The mechanism is
+new (luxury dairy flood, not an emulsion), not a rewording.
+
+Final line (140 characters, inside the 1-180 gate):
+
+> Tear open 1 cold burrata ball over the steaming noodles so its creamy center floods the broth and coats every strand in rich, milky ribbons.

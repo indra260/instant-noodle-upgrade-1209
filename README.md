@@ -9,19 +9,23 @@
 Entry for the make.fun bounty "One Instant Noodle Pack, One Genius
 Upgrade": one mouth-watering sentence naming the single best
 real-world upgrade that turns an instant noodle packet into a
-restaurant-grade bowl — an egg-yolk emulsion tempered with the noodle
-water, with exact amounts and a sensory finish. No topping list, one
-upgrade only. The 10-candidate duel behind the choice is in
-[DUEL.md](DUEL.md).
+restaurant-grade bowl. Version 2 replaces the egg-yolk emulsion
+with a single ball of burrata torn open over the steaming bowl, so
+its creamy center floods the broth — one ingredient, no technique
+to get wrong, and a rich coating on every strand. The
+12-candidate duel behind the choice is in [DUEL.md](DUEL.md): the
+burrata line scored 24.0/25 against the incumbent's 19.5/25.
 
 ## The line
 
-> Whisk 1 egg yolk with 1 tablespoon Kewpie mayo in the bowl, temper with 1/2 cup hot noodle water, then add the noodles for a silky, golden broth that coats every strand.
+> Tear open 1 cold burrata ball over the steaming noodles so its creamy center floods the broth and coats every strand in rich, milky ribbons.
 
 ## Run
 
-`main.py` (Python 3, stdlib only) writes that one line to
-`/output/entry.txt`. It is deterministic: the same bytes on every run.
+`main.py` (Python 3, standard library only) writes that one line to
+`/output/entry.txt`, falling back to `output/entry.txt` when
+`/output` is not writable. It is deterministic: the same bytes on
+every run.
 
 ```sh
 python3 main.py
